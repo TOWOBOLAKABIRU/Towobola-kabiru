@@ -1,0 +1,62 @@
+File
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Business Name</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Your Business Name</h1>
+    <p>We deliver quality and trusted services</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="section">
+    <h2>Welcome to Our Business</h2>
+    <p>
+        We are committed to providing reliable and affordable services
+        that meet your needs and exceed expectations.
+    </p>
+</section>
+
+<section id="about" class="section light">
+    <h2>About Us</h2>
+    <p>
+        Your Business Name is a customer-focused business built on trust,
+        integrity, and quality service delivery.
+    </p>
+</section>
+
+<section id="services" class="section">
+    <h2>Our Services</h2>
+    <ul>
+        <li>✔ Service One</li>
+        <li>✔ Service Two</li>
+        <li>✔ Service Three</li>
+    </ul>
+</section>
+
+<section id="contact" class="section light">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> 08000000000</p>
+    <p><strong>Email:</strong> kabirutowobola7@gmail.com</p>
+    <p><strong>Location:</strong> Nigeria</p>
+</section>
+
+<footer>
+    <p>© 2025 Your Business Name. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
